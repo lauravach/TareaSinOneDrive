@@ -1,0 +1,14 @@
+C:\Users\laura\Desktop\TareaSinOneDrive\TareaSinOneDrive\TareaSinOneDrive\bin\Debug\net10.0\TareaSinOneDrive.exe
+C:\Users\laura\Desktop\TareaSinOneDrive\TareaSinOneDrive\TareaSinOneDrive\bin\Debug\net10.0\TareaSinOneDrive.deps.json
+C:\Users\laura\Desktop\TareaSinOneDrive\TareaSinOneDrive\TareaSinOneDrive\bin\Debug\net10.0\TareaSinOneDrive.runtimeconfig.json
+C:\Users\laura\Desktop\TareaSinOneDrive\TareaSinOneDrive\TareaSinOneDrive\bin\Debug\net10.0\TareaSinOneDrive.dll
+C:\Users\laura\Desktop\TareaSinOneDrive\TareaSinOneDrive\TareaSinOneDrive\bin\Debug\net10.0\TareaSinOneDrive.pdb
+C:\Users\laura\Desktop\TareaSinOneDrive\TareaSinOneDrive\TareaSinOneDrive\obj\Debug\net10.0\TareaSinOneDrive.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\laura\Desktop\TareaSinOneDrive\TareaSinOneDrive\TareaSinOneDrive\obj\Debug\net10.0\TareaSinOneDrive.AssemblyInfoInputs.cache
+C:\Users\laura\Desktop\TareaSinOneDrive\TareaSinOneDrive\TareaSinOneDrive\obj\Debug\net10.0\TareaSinOneDrive.AssemblyInfo.cs
+C:\Users\laura\Desktop\TareaSinOneDrive\TareaSinOneDrive\TareaSinOneDrive\obj\Debug\net10.0\TareaSinOneDrive.csproj.CoreCompileInputs.cache
+C:\Users\laura\Desktop\TareaSinOneDrive\TareaSinOneDrive\TareaSinOneDrive\obj\Debug\net10.0\TareaSinOneDrive.dll
+C:\Users\laura\Desktop\TareaSinOneDrive\TareaSinOneDrive\TareaSinOneDrive\obj\Debug\net10.0\refint\TareaSinOneDrive.dll
+C:\Users\laura\Desktop\TareaSinOneDrive\TareaSinOneDrive\TareaSinOneDrive\obj\Debug\net10.0\TareaSinOneDrive.pdb
+C:\Users\laura\Desktop\TareaSinOneDrive\TareaSinOneDrive\TareaSinOneDrive\obj\Debug\net10.0\TareaSinOneDrive.genruntimeconfig.cache
+C:\Users\laura\Desktop\TareaSinOneDrive\TareaSinOneDrive\TareaSinOneDrive\obj\Debug\net10.0\ref\TareaSinOneDrive.dll
